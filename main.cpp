@@ -72,6 +72,8 @@ int build(bool isDebug = true, osVer os = osVer::hostOsVer()){
 		system(postbuildCmd.c_str());
 	}
 
+	bldr.generateCompileCommandDB();
+
 	return 0;
 }
 
@@ -100,6 +102,9 @@ int clean(){
 		std::cout<<"Command $ "<<cleanCmd<<std::endl;
 		system(cleanCmd.c_str());
 	}
+
+	if(std::filesystem::exists("compile_commands.json"))
+		std::filesystem::remove("compile_commands.json");
 
 	return 0;
 }
