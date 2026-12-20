@@ -3,7 +3,9 @@ OBJS = main.cpp.o \
        depMan.cpp.o \
        builder.cpp.o \
        paths.cpp.o \
-       json.cpp.o
+       json.cpp.o \
+       osVer.cpp.o \
+       customCommand.cpp.o
 
 OUT     = cppkg
 CXX    = g++
@@ -11,7 +13,7 @@ CC      = gcc
 CC_ACCEL = ccache
 BUILD_CXX_FLAGS	 = -Wall -std=c++20 -g -flto -fuse-linker-plugin
 BULID_CC_FLAGS   =
-LINK_OPTS	 =  -flto -fuse-linker-plugin -lcurl
+LINK_OPTS	 =  -flto -fuse-linker-plugin -lcurl -larchive
 
 all: $(OBJS)
 	$(CC_ACCEL) $(CXX) $(OBJS) $(BUILD_CXX_FLAGS) -g -o $(OUT) $(LINK_OPTS)
