@@ -1,6 +1,6 @@
 {
 	"name": "OwnVST3",
-	"version": "472f37c",
+	"version": "aca6a1f",
 	"type": "library",
 	"binName": "libownvst3",
 	"source": [],
@@ -24,7 +24,7 @@
 	},
 	"prebuildCommands":[
 		"git clone --depth 1 --recursive https://github.com/0x0015/OwnVST3.git",
-		"cd OwnVST3;git checkout 472f37c"
+		"cd OwnVST3;git checkout aca6a1f"
 	],
 	"externalBuildCommand": [
 		"mkdir OwnVST3/build",
