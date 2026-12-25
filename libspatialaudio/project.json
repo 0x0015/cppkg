@@ -4,7 +4,7 @@
 	"type": "library",
 	"binName": "libspatialaudio",
 	"source": [],
-	"compileFlags": [],
+	"compileFlags": ["-D_USE_MATH_DEFINES"],
 	"linkFlags": [],
 	"debug": {
 		"compileFlags": ["-g", "-Wall"],
